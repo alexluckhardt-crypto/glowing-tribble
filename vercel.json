@@ -1,0 +1,25 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "functions": {
+    "src/app/api/upload-url/route.ts": {
+      "maxDuration": 300
+    },
+    "src/app/api/process-video/route.ts": {
+      "maxDuration": 300
+    },
+    "src/app/api/style-packs/[id]/analyze/route.ts": {
+      "maxDuration": 300
+    },
+    "src/app/api/hook-score/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/pre-upload-check/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/recut-segment/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}
